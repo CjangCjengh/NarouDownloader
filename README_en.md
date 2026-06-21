@@ -29,14 +29,17 @@ Get `NarouDownloader.exe` from the [Releases](https://github.com/CjangCjengh/Nar
 ## GUI usage
 
 1. Run `NarouDownloader.exe`.
-2. Paste the novel's top-page URL into the "Novel URL" field.  
-   Example: `https://ncode.syosetu.com/n6316bn/`
-3. Set the output format (EPUB / TXT), save folder, chapter range, thread count, etc.
-4. Click the **Download** button.
-
-### Language switch
-
-Use the dropdown at the top of the window. The default is **Japanese**.
+2. Select a language from the dropdown at the top (default: Japanese).
+3. Optionally enter a **Cookie (optional)** such as `cf_clearance=...` for Cloudflare-protected sites.
+4. Adjust **threads / interval (s) / retry**.
+5. In the left **Download** group set:
+   - **From Chapter / To Chapter**: check to set a range; leave unchecked for all chapters.
+   - Options: Include notices, Strip blanks, Keep HTML, Compress EPUB, Download images, Stop on error, Add novel ID to filename, Add chapter range to filename, Vertical, Gothic (default Mincho).
+   - **Save to**: output folder.
+   - **Novel URL**: the novel top-page URL, e.g. `https://ncode.syosetu.com/n6316bn/`.
+   - **Format**: EPUB / TXT.
+6. Click **Start** to download immediately, or **Add to queue** to queue multiple novels.
+7. Review the queue list on the right and click **Download** to run the batch.
 
 ## Command-line / headless usage
 
@@ -54,12 +57,12 @@ NarouDownloader --url <NOVEL_URL> [options]
 | `--dir <path>` | Output directory (file name auto) |
 | `--epub` / `--txt` | Output format (default: epub) |
 | `--threads <n>` | Parallel thread count (default: 5) |
-| `--interval <sec>` | Interval between batches in seconds (default: 0) |
+| `--interval <sec>` | Interval between batches in seconds (default: 0, decimal allowed) |
 | `--retry <n>` | Retry count (default: 3) |
 | `--from <n>` | Start chapter |
 | `--to <n>` | End chapter |
 | `--no-image` | Do not download images |
-| `--no-compress` | Do not compress EPUB |
+| `--compress` / `--no-compress` | Toggle EPUB compression (default: compressed) |
 | `--keep-html` | Keep HTML tags in TXT output |
 | `--strip-blanks` | Remove blank lines in TXT output |
 | `--vertical` | Output EPUB in vertical writing (default: on) |
