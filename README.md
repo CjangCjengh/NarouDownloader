@@ -24,7 +24,7 @@
 
 ## ダウンロード
 
-[Releases](https://github.com/yourname/NarouDownloader/releases) から `NarouDownloader.exe` を取得してください。
+[Releases](https://github.com/CjangCjengh/NarouDownloader/releases) から `NarouDownloader.exe` を取得してください。
 
 ## 使い方（GUI）
 

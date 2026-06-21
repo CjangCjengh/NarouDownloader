@@ -24,7 +24,7 @@ A Windows tool to batch-download novels from multiple Japanese web novel sites a
 
 ## Download
 
-Get `NarouDownloader.exe` from the [Releases](https://github.com/yourname/NarouDownloader/releases) page.
+Get `NarouDownloader.exe` from the [Releases](https://github.com/CjangCjengh/NarouDownloader/releases) page.
 
 ## GUI usage
 
